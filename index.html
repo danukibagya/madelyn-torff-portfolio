@@ -15,56 +15,27 @@
   <body>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Madelyn Torff home">Madelyn Torff</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
-        <a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
-      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     </header>
     <main>
       <section class="hero" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">UI/UX Designer</p>
-          <h1 id="hero-title">Hello, my name is <span>Madelyn Torff</span></h1>
-          <p class="hero-description">Short text with details about you, what you do or your professional career. You can add more information on the about page.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#projects">Projects</a><a class="button button-outline" href="#about">About me</a></div>
-        </div>
+        <div class="hero-copy"><p class="eyebrow">UI/UX Designer</p><h1 id="hero-title">Hello, my name is <span>Madelyn Torff</span></h1><p class="hero-description">Short text with details about you, what you do or your professional career. You can add more information on the about page.</p><div class="hero-actions"><a class="button button-primary" href="#projects">Projects</a><a class="button button-outline" href="#about">About me</a></div></div>
         <div class="hero-art" aria-label="Portrait of a designer"><div class="hero-blob"></div><img src="assets/images/hero.svg" alt="A designer smelling a flower"></div>
       </section>
       <section class="projects section" id="projects" aria-labelledby="projects-title">
         <div class="section-heading"><h2 id="projects-title">Projects</h2><span aria-hidden="true"></span></div>
         <div class="project-list">
-          <article class="project-card">
-            <div class="project-copy"><h3>Project Name</h3><p>I created this personal project in order to show how to create an interface in Figma using a portfolio as an example.</p><a class="button button-outline" href="#contact">View Project</a></div>
-            <img class="project-image" src="assets/images/project-one.svg" alt="A woman practicing yoga against a marble wall" loading="lazy">
-          </article>
-          <article class="project-card project-card-reversed">
-            <img class="project-image" src="assets/images/project-two.svg" alt="A minimal workspace with a laptop" loading="lazy">
-            <div class="project-copy"><h3>Project Name</h3><p>I created this personal project in order to show how to create an interface in Figma using a portfolio as an example.</p><a class="button button-outline" href="#contact">View Project</a></div>
-          </article>
-          <article class="project-card">
-            <div class="project-copy"><h3>Project Name</h3><p>I created this personal project in order to show how to create an interface in Figma using a portfolio as an example.</p><a class="button button-outline" href="#contact">View Project</a></div>
-            <img class="project-image" src="assets/images/project-three.svg" alt="A product design displayed on a laptop" loading="lazy">
-          </article>
+          <article class="project-card"><div class="project-copy"><h3>Project Name</h3><p>I created this personal project in order to show how to create an interface in Figma using a portfolio as an example.</p><a class="button button-outline" href="#contact">View Project</a></div><img class="project-image" src="https://images.pexels.com/photos/3823207/pexels-photo-3823207.jpeg?auto=compress&cs=tinysrgb&w=800" alt="A woman practicing yoga against a marble wall" loading="lazy"></article>
+          <article class="project-card project-card-reversed"><img class="project-image" src="assets/images/project-two.svg" alt="A minimal workspace with a laptop" loading="lazy"><div class="project-copy"><h3>Project Name</h3><p>I created this personal project in order to show how to create an interface in Figma using a portfolio as an example.</p><a class="button button-outline" href="#contact">View Project</a></div></article>
+          <article class="project-card"><div class="project-copy"><h3>Project Name</h3><p>I created this personal project in order to show how to create an interface in Figma using a portfolio as an example.</p><a class="button button-outline" href="#contact">View Project</a></div><img class="project-image" src="assets/images/project-three.svg" alt="A product design displayed on a laptop" loading="lazy"></article>
         </div>
       </section>
-      <section class="about section" id="about" aria-labelledby="about-title">
-        <div class="about-copy"><h2 id="about-title">About me</h2><p>Nisl arcu, scelerisque neque ut. Tincidunt amet, tempor duis tortor neque auctor dis ipsum. Pretium cras amet odio amet eleifend id sed cras sed. Aliquet risus posuere aliquet imperdiet sit.</p><a class="button button-primary" href="#contact">Resume</a></div>
-        <div class="about-art"><div class="about-blob"></div><img src="assets/images/about.svg" alt="Madelyn Torff" loading="lazy"></div>
-      </section>
+      <section class="about section" id="about" aria-labelledby="about-title"><div class="about-copy"><h2 id="about-title">About me</h2><p>Nisl arcu, scelerisque neque ut. Tincidunt amet, tempor duis tortor neque auctor dis ipsum. Pretium cras amet odio amet eleifend id sed cras sed. Aliquet risus posuere aliquet imperdiet sit.</p><a class="button button-primary" href="#contact">Resume</a></div><div class="about-art"><div class="about-blob"></div><img src="assets/images/about.svg" alt="Madelyn Torff" loading="lazy"></div></section>
       <section class="contact" id="contact" aria-labelledby="contact-title">
         <div class="section-heading"><h2 id="contact-title">Contact</h2><span aria-hidden="true"></span></div>
-        <form class="contact-form">
-          <label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required>
-          <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required>
-          <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required></textarea>
-          <button class="button button-primary" type="submit">Send</button><p class="form-status" role="status" aria-live="polite"></p>
-        </form>
-        <div class="social-links" aria-label="Social links">
-          <a href="https://www.linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4ZM3.8 9h2.9v11.2H3.8V9Zm4.8 0h2.8v1.5h.1a3.1 3.1 0 0 1 2.8-1.7c3 0 3.6 2 3.6 4.6v6.8H15v-6c0-1.4 0-3-1.8-3s-2.1 1.4-2.1 2.9v6.1H8.6V9Z"></path></svg></a>
-          <a href="#contact-name" aria-label="Go to the contact form"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18A1.5 1.5 0 0 1 22.5 7v10a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 17V7A1.5 1.5 0 0 1 3 5.5Zm9 7.1 8-5.2H4l8 5.2Zm-8.5 4.4h17V9.2l-8.1 5.3a.8.8 0 0 1-.8 0L3.5 9.2V17Z"></path></svg></a>
-        </div>
+        <form class="contact-form"><label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required></textarea><button class="button button-primary" type="submit">Send</button><p class="form-status" role="status" aria-live="polite"></p></form>
+        <div class="social-links" aria-label="Social links"><a href="https://www.linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4ZM3.8 9h2.9v11.2H3.8V9Zm4.8 0h2.8v1.5h.1a3.1 3.1 0 0 1 2.8-1.7c3 0 3.6 2 3.6 4.6v6.8H15v-6c0-1.4 0-3-1.8-3s-2.1 1.4-2.1 2.9v6.1H8.6V9Z"></path></svg></a><a href="#contact-name" aria-label="Go to the contact form"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18A1.5 1.5 0 0 1 22.5 7v10a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 17V7A1.5 1.5 0 0 1 3 5.5Zm9 7.1 8-5.2H4l8 5.2Zm-8.5 4.4h17V9.2l-8.1 5.3a.8.8 0 0 1-.8 0L3.5 9.2V17Z"></path></svg></a></div>
         <footer class="site-footer">Madelyn Torff 2021</footer>
       </section>
     </main>
